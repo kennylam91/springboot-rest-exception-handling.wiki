@@ -10,9 +10,9 @@ This is an project working with exception handling in springboot rest controller
 * spring-boot-starter-web
 * spring-boot-starter-security
 ### Expected Result
-`{
-    "type": "validation-fail",
-    "title": "Validation Error",
-    "status": 400,
-    "detail": "Password must have more than 3 characters"
-}`
+{<br/>
+    "type": "validation-fail", <br/>
+    "title": "Validation Error",<br/>
+    "status": 400, <br/>
+    "detail": "Password must have more than 3 characters"<br/>
+}
